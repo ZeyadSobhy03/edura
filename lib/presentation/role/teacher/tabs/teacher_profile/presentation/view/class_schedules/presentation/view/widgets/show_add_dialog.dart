@@ -1,5 +1,5 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../../../l10n/app_localizations.dart';
 import '../../view_model/class_schedules_view_model.dart';

@@ -1,5 +1,5 @@
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/data/model/teacher_profile_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../core/resources/routes/route_manger.dart';
 import '../../../../../../../../../l10n/app_localizations.dart';

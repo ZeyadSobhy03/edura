@@ -6,7 +6,7 @@ import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/section/exams/section/add_question_button.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/section/exams/section/exam_header.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view_model/exam/exam_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';

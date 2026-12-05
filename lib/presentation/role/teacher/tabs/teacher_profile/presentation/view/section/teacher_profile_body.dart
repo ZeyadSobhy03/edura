@@ -3,7 +3,7 @@ import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentatio
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_detail.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_info_row.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_stat_row.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TeacherProfileBody extends StatelessWidget {
   const TeacherProfileBody({

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../teacher/tabs/dashboard/data/model/teacher_notification/notification_model.dart';
 

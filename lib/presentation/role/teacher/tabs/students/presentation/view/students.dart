@@ -5,7 +5,7 @@ import 'package:edura/core/widgets/custom_text_formed_field.dart';
 import 'package:edura/core/widgets/grade_chip.dart';
 import 'package:edura/presentation/role/teacher/tabs/students/presentation/view/section/student_card.dart';
 import 'package:edura/presentation/role/teacher/tabs/students/presentation/view_model/student/student_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../core/widgets/custom_text.dart';

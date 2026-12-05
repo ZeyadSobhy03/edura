@@ -7,7 +7,7 @@ import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentatio
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view/section/published_tab.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view/widgets/teacher_lessons_tab_selector.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view_model/lessons/teacher_lessons_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 

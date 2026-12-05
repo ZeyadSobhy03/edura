@@ -4,7 +4,7 @@ import 'package:edura/core/model/exam_model.dart';
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view/exam_details/section/question_card.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view_model/exam_view_model.dart'; // file that contains StudentExamCubit
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

@@ -1,7 +1,7 @@
 import 'package:edura/core/extensions/text_ex.dart';
 import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/data/model/teacher_notification/notification_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../../core/resources/colors/color_manger.dart';
 import '../../../../../../../../../../l10n/app_localizations.dart';

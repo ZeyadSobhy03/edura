@@ -9,7 +9,7 @@ import 'package:edura/core/widgets/custom_text_button.dart';
 import 'package:edura/core/widgets/custom_text_formed_field.dart';
 import 'package:edura/l10n/app_localizations.dart';
 import 'package:edura/presentation/auth/forget_password/presentation/view_model/forget_password_view_model.dart'; // adjust path
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttertoast/fluttertoast.dart';

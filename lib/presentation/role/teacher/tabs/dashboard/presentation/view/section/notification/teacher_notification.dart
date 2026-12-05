@@ -10,7 +10,7 @@ import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/widgets/notification_tile.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view_model/teacher_notification/teacher_notification_view_model.dart';
 import 'package:edura/presentation/role/teacher/tabs/students/presentation/view_model/student/student_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';

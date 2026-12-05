@@ -1,7 +1,7 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/section/notes/section/recent_note_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../../core/model/note_folder_model.dart';
 import '../../../../../../../../../../l10n/app_localizations.dart';

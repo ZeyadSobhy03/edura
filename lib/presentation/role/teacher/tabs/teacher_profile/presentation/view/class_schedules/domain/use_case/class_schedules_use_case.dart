@@ -1,5 +1,5 @@
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/class_schedules/data/repositories/class_schedules_repositories.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../data/model/class_schedules.dart';

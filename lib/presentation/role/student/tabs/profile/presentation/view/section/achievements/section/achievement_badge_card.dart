@@ -2,7 +2,7 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/core/resources/localization/achievement_l10n.dart';
 import 'package:edura/core/widgets/custom_text.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../data/model/achievements/achievement_model.dart';

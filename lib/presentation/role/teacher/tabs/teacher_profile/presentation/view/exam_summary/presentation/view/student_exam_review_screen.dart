@@ -1,7 +1,7 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view/exam_details/section/question_card.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/exam_summary/presentation/view_model/student_exam_review/student_exam_review_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../../../../core/model/student_exam_review_args.dart';

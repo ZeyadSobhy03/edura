@@ -6,7 +6,7 @@ import 'package:edura/core/widgets/custom_label.dart';
 import 'package:edura/l10n/app_localizations.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view/section/custom_exam_card.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view_model/exam_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

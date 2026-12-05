@@ -1,5 +1,5 @@
 import 'package:edura/presentation/role/teacher/tabs/dashboard/data/model/teacher_notification/notification_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../core/resources/colors/color_manger.dart';
 import '../../../../../../../../../core/widgets/custom_label.dart';

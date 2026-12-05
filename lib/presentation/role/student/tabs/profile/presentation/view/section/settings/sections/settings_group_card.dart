@@ -1,5 +1,5 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SettingsGroupCard extends StatelessWidget {
   const SettingsGroupCard({super.key, required this.children});

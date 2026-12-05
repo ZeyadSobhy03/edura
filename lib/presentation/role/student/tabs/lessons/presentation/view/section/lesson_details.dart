@@ -1,5 +1,5 @@
 import 'package:edura/core/resources/routes/route_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../../../../../../core/model/lesson_model.dart';

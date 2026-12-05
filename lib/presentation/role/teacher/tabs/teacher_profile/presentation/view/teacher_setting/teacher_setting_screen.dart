@@ -3,7 +3,7 @@ import 'package:edura/core/widgets/change_language_card.dart';
 import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/teacher_setting/section/account_section.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/teacher_setting/section/support_section.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/model/teacher_profile_model.dart';
 import '../../../../../../../../l10n/app_localizations.dart';

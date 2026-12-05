@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../../l10n/app_localizations.dart';
 import '../../../../../../../student/tabs/profile/presentation/view/section/settings/sections/settings_group_card.dart';

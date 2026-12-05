@@ -10,7 +10,7 @@ import 'package:edura/core/widgets/divider_row.dart';
 import 'package:edura/l10n/app_localizations.dart';
 import 'package:edura/presentation/auth/login/presentation/view/login.dart';
 import 'package:edura/presentation/auth/login/presentation/view_model/login_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttertoast/fluttertoast.dart';

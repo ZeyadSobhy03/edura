@@ -1,5 +1,5 @@
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_stat_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../core/resources/colors/color_manger.dart';
 import '../../../../../../../../l10n/app_localizations.dart';

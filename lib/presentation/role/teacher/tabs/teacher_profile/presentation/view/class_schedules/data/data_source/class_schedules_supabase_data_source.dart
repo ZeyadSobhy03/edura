@@ -1,6 +1,6 @@
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/class_schedules/data/data_source/class_schedules_remote_data_source.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/class_schedules/data/model/class_schedules.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:injectable/injectable.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

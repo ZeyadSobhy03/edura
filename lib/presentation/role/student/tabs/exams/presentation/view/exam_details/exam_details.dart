@@ -3,7 +3,7 @@ import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/core/resources/routes/route_manger.dart';
 import 'package:edura/core/widgets/custom_elevated_button.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view/exam_details/section/exam_detail_header.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../l10n/app_localizations.dart';
 import '../widgets/quiz_stat_card.dart';

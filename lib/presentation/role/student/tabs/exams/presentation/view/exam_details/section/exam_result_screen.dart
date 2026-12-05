@@ -4,7 +4,7 @@ import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/student/tabs/exams/data/model/student_question_model.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view/exam_details/section/question_card.dart';
 import 'package:edura/presentation/role/student/tabs/exams/presentation/view_model/exam_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../../../core/resources/routes/route_manger.dart';

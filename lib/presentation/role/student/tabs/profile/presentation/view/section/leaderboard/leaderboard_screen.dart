@@ -1,7 +1,7 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/section/leaderboard/widgets/leaderboard_podium.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../../../../l10n/app_localizations.dart';

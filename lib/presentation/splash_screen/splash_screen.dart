@@ -5,7 +5,7 @@ import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/core/widgets/loading_dots.dart';
 import 'package:edura/presentation/auth/login/data/data_source/local/login_hive_data_source.dart';
 import 'package:edura/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

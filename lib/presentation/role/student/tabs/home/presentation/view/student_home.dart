@@ -11,7 +11,7 @@ import 'package:edura/presentation/role/student/tabs/home/presentation/view/widg
 import 'package:edura/presentation/role/student/tabs/home/presentation/view/widgets/quick_action_card.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view_model/student_profile/student_profile_view_model.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view_model/lessons/teacher_lessons_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

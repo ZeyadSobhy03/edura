@@ -1,5 +1,5 @@
 import 'package:edura/core/helper/file_downloader.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 
 import '../../../../../../../../core/model/lesson_model.dart';

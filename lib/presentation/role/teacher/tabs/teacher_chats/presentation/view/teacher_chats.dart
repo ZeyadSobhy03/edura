@@ -10,7 +10,7 @@ import 'package:edura/core/widgets/custom_label.dart';
 import 'package:edura/core/widgets/custom_text_formed_field.dart';
 import 'package:edura/l10n/app_localizations.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_chats/presentation/view/section/chat_conversation_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

@@ -10,7 +10,7 @@ import 'package:edura/l10n/app_localizations.dart';
 import 'package:edura/presentation/auth/register/presentation/view/section/register_body.dart';
 import 'package:edura/presentation/auth/register/presentation/view_model/register_view_model.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 

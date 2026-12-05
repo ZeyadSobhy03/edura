@@ -3,7 +3,7 @@ import 'package:edura/core/widgets/custom_text.dart';
 import 'package:edura/core/widgets/custom_text_formed_field.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view/widgets/lesson_grade_selector.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_lessons/presentation/view/widgets/subject_selector.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/model/lessons/new_lesson_model.dart';
 import '../../../../../../../../l10n/app_localizations.dart';

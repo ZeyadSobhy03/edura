@@ -1,5 +1,5 @@
 import 'package:edura/core/resources/colors/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomTextButton extends StatelessWidget {
   const CustomTextButton({super.key, this.onPressed, required this.text,  this.textColor= ColorManager.primary});

@@ -5,7 +5,7 @@ import 'package:edura/presentation/role/student/tabs/exams/presentation/view/exa
 import 'package:edura/presentation/role/student/tabs/home/presentation/view/student_home.dart';
 import 'package:edura/presentation/role/student/tabs/lessons/presentation/view/lessons.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/profile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StudentMainLayout extends StatefulWidget {
   const StudentMainLayout({super.key, required this.initialIndex});

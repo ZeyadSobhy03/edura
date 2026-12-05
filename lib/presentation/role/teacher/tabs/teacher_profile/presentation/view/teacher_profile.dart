@@ -4,7 +4,7 @@ import 'package:edura/presentation/auth/log_out/presentation/view_model/log_out_
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_profile_body.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view/section/teacher_profile_header.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_profile/presentation/view_model/teacher_profile/teacher_profile_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';

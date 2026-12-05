@@ -2,7 +2,7 @@
 import 'package:edura/core/model/chat_args.dart';
 import 'package:edura/core/resources/colors/color_manger.dart';
 import 'package:edura/presentation/role/teacher/tabs/teacher_chats/presentation/view_model/chats_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../l10n/app_localizations.dart';

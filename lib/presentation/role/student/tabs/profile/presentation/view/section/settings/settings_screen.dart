@@ -7,7 +7,7 @@ import 'package:edura/presentation/role/student/tabs/profile/presentation/view/s
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/section/settings/sections/settings_group_card.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/section/settings/sections/settings_section_header.dart';
 import 'package:edura/presentation/role/student/tabs/profile/presentation/view/section/settings/widgets/settings_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

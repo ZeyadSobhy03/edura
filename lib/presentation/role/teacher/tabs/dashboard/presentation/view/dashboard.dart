@@ -7,7 +7,7 @@ import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/widgets/quick_action_card.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/widgets/stat_card.dart';
 import 'package:edura/presentation/role/teacher/tabs/dashboard/presentation/view/widgets/student_growth_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 

@@ -1,7 +1,7 @@
 import 'package:edura/core/extensions/date_ex.dart';
 import 'package:edura/core/model/chat_conversation_model.dart';
 import 'package:edura/core/resources/colors/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../../../../../core/widgets/custom_text.dart';
 
