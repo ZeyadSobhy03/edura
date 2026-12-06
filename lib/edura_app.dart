@@ -20,8 +20,14 @@ class EduraApp extends StatelessWidget {
       splitScreenMode: true,
       child: BlocBuilder<LanguageCubit, Locale>(
         builder: (context, locale) {
+          debugPrint(GlobalMaterialLocalizations.delegates
+              .map((d) => '${d.runtimeType}: ar=${d.isSupported(const Locale('ar'))}')
+              .join('\n'));
           return MaterialApp(
-            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            localizationsDelegates: [
+              AppLocalizations.delegate,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
             supportedLocales: AppLocalizations.supportedLocales,
             locale: locale,
             color: ColorManager.white,

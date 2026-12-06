@@ -68,12 +68,12 @@ void main() async {
 
   final googleSignIn = GoogleSignIn.instance;
   await Supabase.initialize(
-    url: '-------------------------',
-    publishableKey: '-------------------------',
-  );
+         url: 'https://daxgkzzwfnpyqsjcpnad.supabase.co',
+         publishableKey: 'sb_publishable_nY126vB7GG51e9EW2SOxew_A8wycwJY',
+        );
   await googleSignIn.initialize(
     serverClientId:
-        "-------------------------",
+        "253234772403-pn4ubo3k6lkg9tkmaoolps40ruv8fjh4.apps.googleusercontent.com",
   );
   await _initializeHive();
   configureDependencies();

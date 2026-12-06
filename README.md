@@ -57,46 +57,25 @@ Edura helps schools and instructors manage teaching and learning in a simple dig
 
 ---
 
-## 🧭 App Navigation (Tabs Explanation)
+## 👥 App Roles and Tabs
 
-### Student Tabs
+Edura has two role-based experiences. Users choose **Student** or **Teacher** when signing in, and each role has its own tabs and tools.
 
-1. **Home**
-   - Main student overview screen.
-   - Shows important updates, notifications, and quick indicators.
+### Student experience
 
-2. **Lessons**
-   - Contains lesson content and learning material.
-   - Supports following learning progress.
+- **Home** — See learning stats, announcements, recent lessons, and shortcuts to lessons, exams, chats, and the schedule.
+- **Lessons** — Browse lesson videos and materials, then follow lesson progress.
+- **Exams** — Browse exams by status (available, upcoming, completed, or closed), take available exams, and review results. The screenshot below shows the completed-exams view.
+- **Chats** — Message teachers and read conversations.
+- **Profile** — Review personal progress and open schedule, homework, achievements, attendance, notes, and account settings.
 
-3. **Exams**
-   - Shows available exams and exam states.
-   - Lets students take exams and view outcomes.
+### Teacher experience
 
-4. **Profile**
-   - Student personal area.
-   - Includes schedule, notes, attendance, achievements, leaderboard, and account data.
-
-### Teacher Tabs
-
-1. **Dashboard**
-   - Teacher control center.
-   - Shows analytics, activities, and summary metrics.
-
-2. **Students**
-   - Student-related management and monitoring.
-   - Helps track progress and class-level data.
-
-3. **Lessons**
-   - Create and manage lessons.
-   - Add homework and review submissions.
-
-4. **Chats**
-   - Communication area for teacher messaging.
-
-5. **Profile**
-   - Teacher account/settings area.
-   - Includes classes/subjects, schedules, grades, payments/settings, and exam summary.
+- **Dashboard** — Review class and activity summaries, recent updates, and quick actions such as adding a lesson or creating an exam.
+- **Lessons** — Create and manage lessons, upload videos and PDFs, add homework, and record attendance.
+- **Students** — Search and review the student roster, grades, attendance, and progress.
+- **Chats** — Communicate with students.
+- **Profile** — Manage teacher details, subjects and classes, payments, analytics, settings, and exam results.
 
 ---
 
@@ -226,19 +205,63 @@ Contributions are welcome.
 
 ---
 
-## 🖼️ Screenshots (Add Yours Here)
+## 🖼️ App Screenshots
 
-Replace placeholders below with real screenshots:
+Screenshots below show the main tab for each role. Edura supports both English and Arabic; these captures show the Arabic interface.
 
-- `[Screenshot: Student Home]`
-- `[Screenshot: Student Lessons]`
-- `[Screenshot: Student Exams]`
-- `[Screenshot: Student Profile]`
-- `[Screenshot: Teacher Dashboard]`
-- `[Screenshot: Teacher Students]`
-- `[Screenshot: Teacher Lessons]`
-- `[Screenshot: Teacher Chats]`
-- `[Screenshot: Teacher Profile]`
+### Student tabs
+
+<details>
+<summary>Home</summary>
+<img src="docs/screenshots/student-home.jpg" alt="Student Home tab" width="320">
+</details>
+
+<details>
+<summary>Lessons</summary>
+<img src="docs/screenshots/student-lessons.jpg" alt="Student Lessons tab" width="320">
+</details>
+
+<details>
+<summary>Exams</summary>
+<img src="docs/screenshots/student-exams.jpg" alt="Student Exams tab showing completed exams and results" width="320">
+</details>
+
+<details>
+<summary>Chats</summary>
+<img src="docs/screenshots/student-chats.jpg" alt="Student conversation with a teacher" width="320">
+</details>
+
+<details>
+<summary>Profile</summary>
+<img src="docs/screenshots/student-profile.jpg" alt="Student Profile tab" width="320">
+</details>
+
+### Teacher tabs
+
+<details>
+<summary>Dashboard</summary>
+<img src="docs/screenshots/teacher-dashboard.jpg" alt="Teacher Dashboard tab" width="320">
+</details>
+
+<details>
+<summary>Lessons</summary>
+<img src="docs/screenshots/teacher-lessons.jpg" alt="Teacher Lessons tab" width="320">
+</details>
+
+<details>
+<summary>Students</summary>
+<img src="docs/screenshots/teacher-students.jpg" alt="Teacher Students tab" width="320">
+</details>
+
+<details>
+<summary>Chats</summary>
+<img src="docs/screenshots/teacher-chats.jpg" alt="Teacher Chats tab" width="320">
+</details>
+
+<details>
+<summary>Profile</summary>
+<img src="docs/screenshots/teacher-profile.jpg" alt="Teacher Profile tab" width="320">
+</details>
 
 ---
 

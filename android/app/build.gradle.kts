@@ -27,7 +27,7 @@ kotlin {
 
 android {
     namespace = "com.example.edura"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
