@@ -213,54 +213,54 @@ Screenshots below show the main tab for each role. Edura supports both English a
 
 <details>
 <summary>Home</summary>
-<img src="docs/screenshots/student-home.jpg" alt="Student Home tab" width="320">
+<img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="320">
 </details>
 
 <details>
 <summary>Lessons</summary>
-<img src="docs/screenshots/student-lessons.jpg" alt="Student Lessons tab" width="320">
+<img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="320">
 </details>
 
 <details>
 <summary>Exams</summary>
-<img src="docs/screenshots/student-exams.jpg" alt="Student Exams tab showing completed exams and results" width="320">
+<img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="320">
 </details>
 
 <details>
 <summary>Chats</summary>
-<img src="docs/screenshots/student-chats.jpg" alt="Student conversation with a teacher" width="320">
+<img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="320">
 </details>
 
 <details>
 <summary>Profile</summary>
-<img src="docs/screenshots/student-profile.jpg" alt="Student Profile tab" width="320">
+<img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="320">
 </details>
 
 ### Teacher tabs
 
 <details>
 <summary>Dashboard</summary>
-<img src="docs/screenshots/teacher-dashboard.jpg" alt="Teacher Dashboard tab" width="320">
+<img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="320">
 </details>
 
 <details>
 <summary>Lessons</summary>
-<img src="docs/screenshots/teacher-lessons.jpg" alt="Teacher Lessons tab" width="320">
+<img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="320">
 </details>
 
 <details>
 <summary>Students</summary>
-<img src="docs/screenshots/teacher-students.jpg" alt="Teacher Students tab" width="320">
+<img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="320">
 </details>
 
 <details>
 <summary>Chats</summary>
-<img src="docs/screenshots/teacher-chats.jpg" alt="Teacher Chats tab" width="320">
+<img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="320">
 </details>
 
 <details>
 <summary>Profile</summary>
-<img src="docs/screenshots/teacher-profile.jpg" alt="Teacher Profile tab" width="320">
+<img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="320">
 </details>
 
 ---
