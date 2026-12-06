@@ -241,6 +241,3 @@ Two role-based workspaces, followed by the full gallery of all 53 screens. Edura
 
 ---
 
-## 📄 License
-
-Add your preferred license here (for example: MIT).
