@@ -1,7 +1,15 @@
-# Edura 📚
-
-Edura is a Flutter educational platform for **teachers** and **students**.
-It combines lessons, homework, exams, analytics, messaging, and profile tools in one application.
+<div align="center">
+  <img src="assets/images/logo.png" alt="Edura app icon" width="112">
+  <h1>EDURA</h1>
+  <p><strong>Learning and teaching, in one place.</strong></p>
+  <p>A bilingual education app with dedicated experiences for students and teachers.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter&logoColor=white" alt="Built with Flutter">
+    <img src="https://img.shields.io/badge/Languages-English%20%7C%20Arabic-2563EB" alt="English and Arabic">
+    <img src="https://img.shields.io/badge/Roles-Student%20%7C%20Teacher-7C3AED" alt="Student and Teacher roles">
+    <img src="https://img.shields.io/badge/Screens-53-0F9D8A" alt="53 app screenshots">
+  </p>
+</div>
 
 ---
 
@@ -207,121 +215,111 @@ Contributions are welcome.
 
 ## 🖼️ App Screenshots
 
-Screenshots below show the main tab for each role. Edura supports both English and Arabic; these captures show the Arabic interface.
+Explore the two role-based workspaces below, then browse all 53 app screens. Edura supports English and Arabic; these captures show the Arabic interface.
 
-### Student tabs
+### 🎓 Student experience
 
-#### Home
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Home</strong><br><sub>Learning overview and recent activity</sub><br><img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="220"></td>
+    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Browse lessons and learning materials</sub><br><img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Exams</strong><br><sub>Track exam status and results</sub><br><img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="220"></td>
+    <td align="center"><strong>Chats</strong><br><sub>Keep in touch with teachers</sub><br><img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Profile</strong><br><sub>Personal progress and student tools</sub><br><img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="220"></td>
+    <td></td>
+  </tr>
+</table>
 
-<img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="320">
+### 🧑‍🏫 Teacher experience
 
-#### Lessons
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Dashboard</strong><br><sub>Class insights and quick actions</sub><br><img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="220"></td>
+    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Publish lessons and manage homework</sub><br><img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Students</strong><br><sub>Review roster and learner progress</sub><br><img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="220"></td>
+    <td align="center"><strong>Chats</strong><br><sub>Communicate with students</sub><br><img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Profile</strong><br><sub>Teaching details and account tools</sub><br><img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="220"></td>
+    <td></td>
+  </tr>
+</table>
 
-<img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="320">
+### 🗂️ Full app gallery
 
-#### Exams
-
-<img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="320">
-
-#### Chats
-
-<img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="320">
-
-#### Profile
-
-<img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="320">
-
-### Teacher tabs
-
-#### Dashboard
-
-<img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="320">
-
-#### Lessons
-
-<img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="320">
-
-#### Students
-
-<img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="320">
-
-#### Chats
-
-<img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="320">
-
-#### Profile
-
-<img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="320">
-
-### More screens from the `phots/` folder
-
-The gallery below includes the remaining screenshots from the project.
+All additional screens from `phots/`, arranged in a compact gallery.
 
 <table>
 <tr>
-<td align="center"><img src="phots/photo_2_2026-12-06_20-35-33.jpg" alt="App screenshot 2" width="150"><br><sub>Photo 2</sub></td>
-<td align="center"><img src="phots/photo_4_2026-12-06_20-35-33.jpg" alt="App screenshot 4" width="150"><br><sub>Photo 4</sub></td>
-<td align="center"><img src="phots/photo_5_2026-12-06_20-35-33.jpg" alt="App screenshot 5" width="150"><br><sub>Photo 5</sub></td>
-<td align="center"><img src="phots/photo_6_2026-12-06_20-35-34.jpg" alt="App screenshot 6" width="150"><br><sub>Photo 6</sub></td>
+<td align="center"><img src="phots/photo_2_2026-12-06_20-35-33.jpg" alt="Home · announcements" width="150"><br><sub>Home · announcements</sub></td>
+<td align="center"><img src="phots/photo_4_2026-12-06_20-35-33.jpg" alt="Lesson · overview" width="150"><br><sub>Lesson · overview</sub></td>
+<td align="center"><img src="phots/photo_5_2026-12-06_20-35-33.jpg" alt="Lesson · materials" width="150"><br><sub>Lesson · materials</sub></td>
+<td align="center"><img src="phots/photo_6_2026-12-06_20-35-34.jpg" alt="Exams · available" width="150"><br><sub>Exams · available</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_8_2026-12-06_20-35-34.jpg" alt="App screenshot 8" width="150"><br><sub>Photo 8</sub></td>
-<td align="center"><img src="phots/photo_9_2026-12-06_20-35-34.jpg" alt="App screenshot 9" width="150"><br><sub>Photo 9</sub></td>
-<td align="center"><img src="phots/photo_12_2026-12-06_20-35-34.jpg" alt="App screenshot 12" width="150"><br><sub>Photo 12</sub></td>
-<td align="center"><img src="phots/photo_13_2026-12-06_20-35-34.jpg" alt="App screenshot 13" width="150"><br><sub>Photo 13</sub></td>
+<td align="center"><img src="phots/photo_8_2026-12-06_20-35-34.jpg" alt="Exams · locked" width="150"><br><sub>Exams · locked</sub></td>
+<td align="center"><img src="phots/photo_9_2026-12-06_20-35-34.jpg" alt="Exams · locked" width="150"><br><sub>Exams · locked</sub></td>
+<td align="center"><img src="phots/photo_12_2026-12-06_20-35-34.jpg" alt="Student · leaderboard" width="150"><br><sub>Student · leaderboard</sub></td>
+<td align="center"><img src="phots/photo_13_2026-12-06_20-35-34.jpg" alt="Student · schedule" width="150"><br><sub>Student · schedule</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_14_2026-12-06_20-35-34.jpg" alt="App screenshot 14" width="150"><br><sub>Photo 14</sub></td>
-<td align="center"><img src="phots/photo_15_2026-12-06_20-35-34.jpg" alt="App screenshot 15" width="150"><br><sub>Photo 15</sub></td>
-<td align="center"><img src="phots/photo_16_2026-12-06_20-35-34.jpg" alt="App screenshot 16" width="150"><br><sub>Photo 16</sub></td>
-<td align="center"><img src="phots/photo_17_2026-12-06_20-35-34.jpg" alt="App screenshot 17" width="150"><br><sub>Photo 17</sub></td>
+<td align="center"><img src="phots/photo_14_2026-12-06_20-35-34.jpg" alt="Student · achievements" width="150"><br><sub>Student · achievements</sub></td>
+<td align="center"><img src="phots/photo_15_2026-12-06_20-35-34.jpg" alt="Student · profile menu" width="150"><br><sub>Student · profile menu</sub></td>
+<td align="center"><img src="phots/photo_16_2026-12-06_20-35-34.jpg" alt="Student · notes" width="150"><br><sub>Student · notes</sub></td>
+<td align="center"><img src="phots/photo_17_2026-12-06_20-35-34.jpg" alt="Student · attendance" width="150"><br><sub>Student · attendance</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_18_2026-12-06_20-35-34.jpg" alt="App screenshot 18" width="150"><br><sub>Photo 18</sub></td>
-<td align="center"><img src="phots/photo_19_2026-12-06_20-35-34.jpg" alt="App screenshot 19" width="150"><br><sub>Photo 19</sub></td>
-<td align="center"><img src="phots/photo_20_2026-12-06_20-35-34.jpg" alt="App screenshot 20" width="150"><br><sub>Photo 20</sub></td>
-<td align="center"><img src="phots/photo_21_2026-12-06_20-35-34.jpg" alt="App screenshot 21" width="150"><br><sub>Photo 21</sub></td>
+<td align="center"><img src="phots/photo_18_2026-12-06_20-35-34.jpg" alt="Student · account settings" width="150"><br><sub>Student · account settings</sub></td>
+<td align="center"><img src="phots/photo_19_2026-12-06_20-35-34.jpg" alt="Help center" width="150"><br><sub>Help center</sub></td>
+<td align="center"><img src="phots/photo_20_2026-12-06_20-35-34.jpg" alt="Teacher · announcements" width="150"><br><sub>Teacher · announcements</sub></td>
+<td align="center"><img src="phots/photo_21_2026-12-06_20-35-34.jpg" alt="Student · notifications" width="150"><br><sub>Student · notifications</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_22_2026-12-06_20-35-34.jpg" alt="App screenshot 22" width="150"><br><sub>Photo 22</sub></td>
-<td align="center"><img src="phots/photo_24_2026-12-06_20-35-34.jpg" alt="App screenshot 24" width="150"><br><sub>Photo 24</sub></td>
-<td align="center"><img src="phots/photo_26_2026-12-06_20-35-34.jpg" alt="App screenshot 26" width="150"><br><sub>Photo 26</sub></td>
-<td align="center"><img src="phots/photo_27_2026-12-06_20-35-34.jpg" alt="App screenshot 27" width="150"><br><sub>Photo 27</sub></td>
+<td align="center"><img src="phots/photo_22_2026-12-06_20-35-34.jpg" alt="Student · profile tools" width="150"><br><sub>Student · profile tools</sub></td>
+<td align="center"><img src="phots/photo_24_2026-12-06_20-35-34.jpg" alt="Teacher · dashboard activity" width="150"><br><sub>Teacher · dashboard activity</sub></td>
+<td align="center"><img src="phots/photo_26_2026-12-06_20-35-34.jpg" alt="Lesson · attendance roster" width="150"><br><sub>Lesson · attendance roster</sub></td>
+<td align="center"><img src="phots/photo_27_2026-12-06_20-35-34.jpg" alt="Lesson creation · options" width="150"><br><sub>Lesson creation · options</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_28_2026-12-06_20-35-34.jpg" alt="App screenshot 28" width="150"><br><sub>Photo 28</sub></td>
-<td align="center"><img src="phots/photo_29_2026-12-06_20-35-34.jpg" alt="App screenshot 29" width="150"><br><sub>Photo 29</sub></td>
-<td align="center"><img src="phots/photo_30_2026-12-06_20-35-34.jpg" alt="App screenshot 30" width="150"><br><sub>Photo 30</sub></td>
-<td align="center"><img src="phots/photo_31_2026-12-06_20-35-34.jpg" alt="App screenshot 31" width="150"><br><sub>Photo 31</sub></td>
+<td align="center"><img src="phots/photo_28_2026-12-06_20-35-34.jpg" alt="Create lesson · details" width="150"><br><sub>Create lesson · details</sub></td>
+<td align="center"><img src="phots/photo_29_2026-12-06_20-35-34.jpg" alt="Create lesson · video" width="150"><br><sub>Create lesson · video</sub></td>
+<td align="center"><img src="phots/photo_30_2026-12-06_20-35-34.jpg" alt="Create lesson · PDFs" width="150"><br><sub>Create lesson · PDFs</sub></td>
+<td align="center"><img src="phots/photo_31_2026-12-06_20-35-34.jpg" alt="Create homework" width="150"><br><sub>Create homework</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_33_2026-12-06_20-35-34.jpg" alt="App screenshot 33" width="150"><br><sub>Photo 33</sub></td>
-<td align="center"><img src="phots/photo_34_2026-12-06_20-35-34.jpg" alt="App screenshot 34" width="150"><br><sub>Photo 34</sub></td>
-<td align="center"><img src="phots/photo_37_2026-12-06_20-35-34.jpg" alt="App screenshot 37" width="150"><br><sub>Photo 37</sub></td>
-<td align="center"><img src="phots/photo_38_2026-12-06_20-35-34.jpg" alt="App screenshot 38" width="150"><br><sub>Photo 38</sub></td>
+<td align="center"><img src="phots/photo_33_2026-12-06_20-35-34.jpg" alt="Student details · progress" width="150"><br><sub>Student details · progress</sub></td>
+<td align="center"><img src="phots/photo_34_2026-12-06_20-35-34.jpg" alt="Student details · attendance" width="150"><br><sub>Student details · attendance</sub></td>
+<td align="center"><img src="phots/photo_37_2026-12-06_20-35-34.jpg" alt="Teacher analytics · overview" width="150"><br><sub>Teacher analytics · overview</sub></td>
+<td align="center"><img src="phots/photo_38_2026-12-06_20-35-34.jpg" alt="Analytics · revenue" width="150"><br><sub>Analytics · revenue</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_39_2026-12-06_20-35-34.jpg" alt="App screenshot 39" width="150"><br><sub>Photo 39</sub></td>
-<td align="center"><img src="phots/photo_40_2026-12-06_20-35-34.jpg" alt="App screenshot 40" width="150"><br><sub>Photo 40</sub></td>
-<td align="center"><img src="phots/photo_41_2026-12-06_20-35-34.jpg" alt="App screenshot 41" width="150"><br><sub>Photo 41</sub></td>
-<td align="center"><img src="phots/photo_42_2026-12-06_20-35-34.jpg" alt="App screenshot 42" width="150"><br><sub>Photo 42</sub></td>
+<td align="center"><img src="phots/photo_39_2026-12-06_20-35-34.jpg" alt="Analytics · exam performance" width="150"><br><sub>Analytics · exam performance</sub></td>
+<td align="center"><img src="phots/photo_40_2026-12-06_20-35-34.jpg" alt="Teacher · settings" width="150"><br><sub>Teacher · settings</sub></td>
+<td align="center"><img src="phots/photo_41_2026-12-06_20-35-34.jpg" alt="Edit teacher profile" width="150"><br><sub>Edit teacher profile</sub></td>
+<td align="center"><img src="phots/photo_42_2026-12-06_20-35-34.jpg" alt="Teacher · subjects &amp; classes" width="150"><br><sub>Teacher · subjects &amp; classes</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_43_2026-12-06_20-35-34.jpg" alt="App screenshot 43" width="150"><br><sub>Photo 43</sub></td>
-<td align="center"><img src="phots/photo_44_2026-12-06_20-35-34.jpg" alt="App screenshot 44" width="150"><br><sub>Photo 44</sub></td>
-<td align="center"><img src="phots/photo_45_2026-12-06_20-35-34.jpg" alt="App screenshot 45" width="150"><br><sub>Photo 45</sub></td>
-<td align="center"><img src="phots/photo_46_2026-12-06_20-35-34.jpg" alt="App screenshot 46" width="150"><br><sub>Photo 46</sub></td>
+<td align="center"><img src="phots/photo_43_2026-12-06_20-35-34.jpg" alt="Manage classes" width="150"><br><sub>Manage classes</sub></td>
+<td align="center"><img src="phots/photo_44_2026-12-06_20-35-34.jpg" alt="Teacher · pricing" width="150"><br><sub>Teacher · pricing</sub></td>
+<td align="center"><img src="phots/photo_45_2026-12-06_20-35-34.jpg" alt="Teacher · pricing" width="150"><br><sub>Teacher · pricing</sub></td>
+<td align="center"><img src="phots/photo_46_2026-12-06_20-35-34.jpg" alt="Attendance report" width="150"><br><sub>Attendance report</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_47_2026-12-06_20-35-34.jpg" alt="App screenshot 47" width="150"><br><sub>Photo 47</sub></td>
-<td align="center"><img src="phots/photo_48_2026-12-06_20-35-34.jpg" alt="App screenshot 48" width="150"><br><sub>Photo 48</sub></td>
-<td align="center"><img src="phots/photo_49_2026-12-06_20-35-34.jpg" alt="App screenshot 49" width="150"><br><sub>Photo 49</sub></td>
-<td align="center"><img src="phots/photo_50_2026-12-06_20-35-34.jpg" alt="App screenshot 50" width="150"><br><sub>Photo 50</sub></td>
+<td align="center"><img src="phots/photo_47_2026-12-06_20-35-34.jpg" alt="Class schedules" width="150"><br><sub>Class schedules</sub></td>
+<td align="center"><img src="phots/photo_48_2026-12-06_20-35-34.jpg" alt="Homework list" width="150"><br><sub>Homework list</sub></td>
+<td align="center"><img src="phots/photo_49_2026-12-06_20-35-34.jpg" alt="Student · settings" width="150"><br><sub>Student · settings</sub></td>
+<td align="center"><img src="phots/photo_50_2026-12-06_20-35-34.jpg" alt="Student · support settings" width="150"><br><sub>Student · support settings</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="phots/photo_51_2026-12-06_20-35-34.jpg" alt="App screenshot 51" width="150"><br><sub>Photo 51</sub></td>
-<td align="center"><img src="phots/photo_52_2026-12-06_20-35-34.jpg" alt="App screenshot 52" width="150"><br><sub>Photo 52</sub></td>
-<td align="center"><img src="phots/photo_53_2026-12-06_20-35-34.jpg" alt="App screenshot 53" width="150"><br><sub>Photo 53</sub></td>
+<td align="center"><img src="phots/photo_51_2026-12-06_20-35-34.jpg" alt="Sign in · choose role" width="150"><br><sub>Sign in · choose role</sub></td>
+<td align="center"><img src="phots/photo_52_2026-12-06_20-35-34.jpg" alt="Password reset" width="150"><br><sub>Password reset</sub></td>
+<td align="center"><img src="phots/photo_53_2026-12-06_20-35-34.jpg" alt="Email verification" width="150"><br><sub>Email verification</sub></td>
 </tr>
 </table>
 
