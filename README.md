@@ -253,6 +253,78 @@ Screenshots below show the main tab for each role. Edura supports both English a
 
 <img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="320">
 
+### More screens from the `phots/` folder
+
+The gallery below includes the remaining screenshots from the project.
+
+<table>
+<tr>
+<td align="center"><img src="phots/photo_2_2026-12-06_20-35-33.jpg" alt="App screenshot 2" width="150"><br><sub>Photo 2</sub></td>
+<td align="center"><img src="phots/photo_4_2026-12-06_20-35-33.jpg" alt="App screenshot 4" width="150"><br><sub>Photo 4</sub></td>
+<td align="center"><img src="phots/photo_5_2026-12-06_20-35-33.jpg" alt="App screenshot 5" width="150"><br><sub>Photo 5</sub></td>
+<td align="center"><img src="phots/photo_6_2026-12-06_20-35-34.jpg" alt="App screenshot 6" width="150"><br><sub>Photo 6</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_8_2026-12-06_20-35-34.jpg" alt="App screenshot 8" width="150"><br><sub>Photo 8</sub></td>
+<td align="center"><img src="phots/photo_9_2026-12-06_20-35-34.jpg" alt="App screenshot 9" width="150"><br><sub>Photo 9</sub></td>
+<td align="center"><img src="phots/photo_12_2026-12-06_20-35-34.jpg" alt="App screenshot 12" width="150"><br><sub>Photo 12</sub></td>
+<td align="center"><img src="phots/photo_13_2026-12-06_20-35-34.jpg" alt="App screenshot 13" width="150"><br><sub>Photo 13</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_14_2026-12-06_20-35-34.jpg" alt="App screenshot 14" width="150"><br><sub>Photo 14</sub></td>
+<td align="center"><img src="phots/photo_15_2026-12-06_20-35-34.jpg" alt="App screenshot 15" width="150"><br><sub>Photo 15</sub></td>
+<td align="center"><img src="phots/photo_16_2026-12-06_20-35-34.jpg" alt="App screenshot 16" width="150"><br><sub>Photo 16</sub></td>
+<td align="center"><img src="phots/photo_17_2026-12-06_20-35-34.jpg" alt="App screenshot 17" width="150"><br><sub>Photo 17</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_18_2026-12-06_20-35-34.jpg" alt="App screenshot 18" width="150"><br><sub>Photo 18</sub></td>
+<td align="center"><img src="phots/photo_19_2026-12-06_20-35-34.jpg" alt="App screenshot 19" width="150"><br><sub>Photo 19</sub></td>
+<td align="center"><img src="phots/photo_20_2026-12-06_20-35-34.jpg" alt="App screenshot 20" width="150"><br><sub>Photo 20</sub></td>
+<td align="center"><img src="phots/photo_21_2026-12-06_20-35-34.jpg" alt="App screenshot 21" width="150"><br><sub>Photo 21</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_22_2026-12-06_20-35-34.jpg" alt="App screenshot 22" width="150"><br><sub>Photo 22</sub></td>
+<td align="center"><img src="phots/photo_24_2026-12-06_20-35-34.jpg" alt="App screenshot 24" width="150"><br><sub>Photo 24</sub></td>
+<td align="center"><img src="phots/photo_26_2026-12-06_20-35-34.jpg" alt="App screenshot 26" width="150"><br><sub>Photo 26</sub></td>
+<td align="center"><img src="phots/photo_27_2026-12-06_20-35-34.jpg" alt="App screenshot 27" width="150"><br><sub>Photo 27</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_28_2026-12-06_20-35-34.jpg" alt="App screenshot 28" width="150"><br><sub>Photo 28</sub></td>
+<td align="center"><img src="phots/photo_29_2026-12-06_20-35-34.jpg" alt="App screenshot 29" width="150"><br><sub>Photo 29</sub></td>
+<td align="center"><img src="phots/photo_30_2026-12-06_20-35-34.jpg" alt="App screenshot 30" width="150"><br><sub>Photo 30</sub></td>
+<td align="center"><img src="phots/photo_31_2026-12-06_20-35-34.jpg" alt="App screenshot 31" width="150"><br><sub>Photo 31</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_33_2026-12-06_20-35-34.jpg" alt="App screenshot 33" width="150"><br><sub>Photo 33</sub></td>
+<td align="center"><img src="phots/photo_34_2026-12-06_20-35-34.jpg" alt="App screenshot 34" width="150"><br><sub>Photo 34</sub></td>
+<td align="center"><img src="phots/photo_37_2026-12-06_20-35-34.jpg" alt="App screenshot 37" width="150"><br><sub>Photo 37</sub></td>
+<td align="center"><img src="phots/photo_38_2026-12-06_20-35-34.jpg" alt="App screenshot 38" width="150"><br><sub>Photo 38</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_39_2026-12-06_20-35-34.jpg" alt="App screenshot 39" width="150"><br><sub>Photo 39</sub></td>
+<td align="center"><img src="phots/photo_40_2026-12-06_20-35-34.jpg" alt="App screenshot 40" width="150"><br><sub>Photo 40</sub></td>
+<td align="center"><img src="phots/photo_41_2026-12-06_20-35-34.jpg" alt="App screenshot 41" width="150"><br><sub>Photo 41</sub></td>
+<td align="center"><img src="phots/photo_42_2026-12-06_20-35-34.jpg" alt="App screenshot 42" width="150"><br><sub>Photo 42</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_43_2026-12-06_20-35-34.jpg" alt="App screenshot 43" width="150"><br><sub>Photo 43</sub></td>
+<td align="center"><img src="phots/photo_44_2026-12-06_20-35-34.jpg" alt="App screenshot 44" width="150"><br><sub>Photo 44</sub></td>
+<td align="center"><img src="phots/photo_45_2026-12-06_20-35-34.jpg" alt="App screenshot 45" width="150"><br><sub>Photo 45</sub></td>
+<td align="center"><img src="phots/photo_46_2026-12-06_20-35-34.jpg" alt="App screenshot 46" width="150"><br><sub>Photo 46</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_47_2026-12-06_20-35-34.jpg" alt="App screenshot 47" width="150"><br><sub>Photo 47</sub></td>
+<td align="center"><img src="phots/photo_48_2026-12-06_20-35-34.jpg" alt="App screenshot 48" width="150"><br><sub>Photo 48</sub></td>
+<td align="center"><img src="phots/photo_49_2026-12-06_20-35-34.jpg" alt="App screenshot 49" width="150"><br><sub>Photo 49</sub></td>
+<td align="center"><img src="phots/photo_50_2026-12-06_20-35-34.jpg" alt="App screenshot 50" width="150"><br><sub>Photo 50</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="phots/photo_51_2026-12-06_20-35-34.jpg" alt="App screenshot 51" width="150"><br><sub>Photo 51</sub></td>
+<td align="center"><img src="phots/photo_52_2026-12-06_20-35-34.jpg" alt="App screenshot 52" width="150"><br><sub>Photo 52</sub></td>
+<td align="center"><img src="phots/photo_53_2026-12-06_20-35-34.jpg" alt="App screenshot 53" width="150"><br><sub>Photo 53</sub></td>
+</tr>
+</table>
+
 ---
 
 ## 📄 License
