@@ -211,57 +211,47 @@ Screenshots below show the main tab for each role. Edura supports both English a
 
 ### Student tabs
 
-<details>
-<summary>Home</summary>
+#### Home
+
 <img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="320">
-</details>
 
-<details>
-<summary>Lessons</summary>
+#### Lessons
+
 <img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="320">
-</details>
 
-<details>
-<summary>Exams</summary>
+#### Exams
+
 <img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="320">
-</details>
 
-<details>
-<summary>Chats</summary>
+#### Chats
+
 <img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="320">
-</details>
 
-<details>
-<summary>Profile</summary>
+#### Profile
+
 <img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="320">
-</details>
 
 ### Teacher tabs
 
-<details>
-<summary>Dashboard</summary>
+#### Dashboard
+
 <img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="320">
-</details>
 
-<details>
-<summary>Lessons</summary>
+#### Lessons
+
 <img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="320">
-</details>
 
-<details>
-<summary>Students</summary>
+#### Students
+
 <img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="320">
-</details>
 
-<details>
-<summary>Chats</summary>
+#### Chats
+
 <img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="320">
-</details>
 
-<details>
-<summary>Profile</summary>
+#### Profile
+
 <img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="320">
-</details>
 
 ---
 
