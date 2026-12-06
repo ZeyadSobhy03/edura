@@ -9,227 +9,137 @@
     <img src="https://img.shields.io/badge/Roles-Student%20%7C%20Teacher-7C3AED" alt="Student and Teacher roles">
     <img src="https://img.shields.io/badge/Screens-53-0F9D8A" alt="53 app screenshots">
   </p>
+  <p>
+    <a href="#-overview">Overview</a> ·
+    <a href="#-features">Features</a> ·
+    <a href="#-roles-and-tabs">Roles</a> ·
+    <a href="#-tech-stack">Tech Stack</a> ·
+    <a href="#-project-structure">Structure</a> ·
+    <a href="#-screenshots">Screenshots</a>
+  </p>
 </div>
 
 ---
 
-## 🎯 Project Goal
+## 🎯 Overview
 
-Edura helps schools and instructors manage teaching and learning in a simple digital flow:
+Edura helps schools and instructors run teaching and learning through one simple digital flow:
 
-- 👩‍🏫 Teachers publish lessons, assignments, and exams.
-- 👨‍🎓 Students learn, submit work, and track progress.
-- 📊 Both sides get useful insights (performance, progress, attendance, and activity).
+| | Role | What they do |
+|---|---|---|
+| 👩‍🏫 | **Teachers** | Publish lessons, assignments, and exams |
+| 👨‍🎓 | **Students** | Learn, submit work, and track their progress |
+| 📊 | **Both** | Get clear insights into performance, progress, attendance, and activity |
 
 ---
 
-## ✨ Core Features
+## ✨ Features
 
-- 🔐 **Authentication**
-  - Email/password login
-  - Google sign-in
+### 🔐 Authentication
+- Email and password login
+- Google sign-in
+- Role selection (Student or Teacher) at sign-in
+- Password reset and email verification
 
-- 👩‍🏫 **Teacher Experience**
-  - Dashboard analytics and activity
-  - Student and class management
-  - Lesson and homework management
-  - Exam creation and results review
-  - Chats and profile settings
+### 👩‍🏫 For Teachers
+- Dashboard with analytics and recent activity
+- Student and class management
+- Lesson and homework management
+- Exam creation and results review
+- Chats and profile settings
 
-- 👨‍🎓 **Student Experience**
-  - Lesson browsing and progress tracking
-  - Homework and exam participation
-  - Attendance, achievements, and leaderboard
-  - Notifications and personal profile
+### 👨‍🎓 For Students
+- Lesson browsing and progress tracking
+- Homework and exam participation
+- Attendance, achievements, and leaderboard
+- Notifications and a personal profile
 
-- 🌍 **Localization**
-  - Arabic and English support with Flutter l10n + ARB
+### 🌍 Localization
+- Full **Arabic** and **English** support (Flutter l10n with ARB files)
 
-- ☁️ **Backend & Services**
-  - Supabase for auth/data workflows
-  - Firebase for app services such as messaging
+### ☁️ Backend & Services
+- **Supabase** for authentication and data workflows
+- **Firebase** for app services such as messaging
+
+---
+
+## 👥 Roles and Tabs
+
+Users choose **Student** or **Teacher** when signing in. Each role has its own tabs and tools.
+
+### 🎓 Student
+
+| Tab | What you can do |
+|---|---|
+| **Home** | See learning stats, announcements, recent lessons, and shortcuts to lessons, exams, chats, and the schedule |
+| **Lessons** | Browse lesson videos and materials and follow your progress |
+| **Exams** | Browse exams by status (available, upcoming, completed, closed), take available exams, and review results |
+| **Chats** | Message teachers and read conversations |
+| **Profile** | Review progress and open schedule, homework, achievements, attendance, notes, and account settings |
+
+### 🧑‍🏫 Teacher
+
+| Tab | What you can do |
+|---|---|
+| **Dashboard** | Review class and activity summaries, recent updates, and quick actions such as adding a lesson or creating an exam |
+| **Lessons** | Create and manage lessons, upload videos and PDFs, add homework, and record attendance |
+| **Students** | Search the roster and review grades, attendance, and progress |
+| **Chats** | Communicate with students |
+| **Profile** | Manage teacher details, subjects and classes, payments, analytics, settings, and exam results |
 
 ---
 
 ## 🏗️ Tech Stack
 
-- **Framework**: Flutter (Dart)
-- **State Management**: `flutter_bloc` (Cubit/BLoC)
-- **Dependency Injection**: `get_it` + `injectable`
-- **Backend/Auth**: `supabase_flutter`
-- **Cloud Services**: `firebase_core`, `firebase_messaging`
-- **Networking**: `dio`
-- **Local Storage**: `hive_ce`
-- **Media & Files**: `video_player`, `chewie`, `file_picker`, `image_picker`
-- **Charts & UI Utilities**: `fl_chart`, `flutter_screenutil`, and more
+| Area | Technology |
+|---|---|
+| Framework | Flutter (Dart) |
+| State management | `flutter_bloc` (Cubit / BLoC) |
+| Dependency injection | `get_it` + `injectable` |
+| Backend and auth | `supabase_flutter` |
+| Cloud services | `firebase_core`, `firebase_messaging` |
+| Networking | `dio` |
+| Local storage | `hive_ce` |
+| Media and files | `video_player`, `chewie`, `file_picker`, `image_picker` |
+| Charts and UI utilities | `fl_chart`, `flutter_screenutil`, and more |
 
 ---
 
-## 👥 App Roles and Tabs
-
-Edura has two role-based experiences. Users choose **Student** or **Teacher** when signing in, and each role has its own tabs and tools.
-
-### Student experience
-
-- **Home** — See learning stats, announcements, recent lessons, and shortcuts to lessons, exams, chats, and the schedule.
-- **Lessons** — Browse lesson videos and materials, then follow lesson progress.
-- **Exams** — Browse exams by status (available, upcoming, completed, or closed), take available exams, and review results. The screenshot below shows the completed-exams view.
-- **Chats** — Message teachers and read conversations.
-- **Profile** — Review personal progress and open schedule, homework, achievements, attendance, notes, and account settings.
-
-### Teacher experience
-
-- **Dashboard** — Review class and activity summaries, recent updates, and quick actions such as adding a lesson or creating an exam.
-- **Lessons** — Create and manage lessons, upload videos and PDFs, add homework, and record attendance.
-- **Students** — Search and review the student roster, grades, attendance, and progress.
-- **Chats** — Communicate with students.
-- **Profile** — Manage teacher details, subjects and classes, payments, analytics, settings, and exam results.
-
----
-
-## 📁 Project Structure (What Each Folder Does)
+## 📁 Project Structure
 
 ```text
 lib/
   core/                # shared infrastructure: DI, resources, helpers, errors, localization helpers
   l10n/                # localization ARB files + generated localization classes
-  presentation/        # feature modules (auth, student, teacher) with UI/view-model/data layers
-  config/              # global app-level configuration (theme, etc.)
+  presentation/        # feature modules (auth, student, teacher) with UI / view-model / data layers
+  config/              # global app configuration (theme, etc.)
   edura_app.dart       # root widget and app-level setup
   main.dart            # entry point: Firebase, Supabase, Hive, DI initialization
 ```
 
-### Important Notes
-
-- `core/` contains reusable building blocks used by multiple features.
-- `presentation/` is organized by feature and role (student/teacher).
-- Many features follow a pattern: **view** -> **view_model (Cubit)** -> **data sources/repositories**.
+- `core/` holds reusable building blocks shared across features.
+- `presentation/` is organized by feature and role (student / teacher).
+- Most features follow the same flow: **view → view model (Cubit) → data sources / repositories**.
 
 ---
 
-## 🚀 Getting Started
+## 🖼️ Screenshots
 
-### 1) Prerequisites
-
-- Flutter SDK installed
-- Android Studio or VS Code
-- Emulator or physical Android/iOS device
-
-Check setup:
-
-```powershell
-flutter doctor
-```
-
-### 2) Install dependencies
-
-```powershell
-flutter pub get
-```
-
-### 3) Configure project services
-
-Make sure these are correctly configured before running:
-
-- Supabase URL + publishable key
-- Google sign-in client ID
-- Firebase configuration (`lib/firebase_options.dart`)
-
-> Security note: do not expose production secrets in public repositories.
-
-### 4) Generate localization files (if ARB changed)
-
-```powershell
-flutter gen-l10n
-```
-
-### 5) Run the app
-
-```powershell
-flutter run
-```
-
----
-
-## 🌍 Localization Guide (AR/EN)
-
-Localization files:
-
-- `lib/l10n/app_en.arb`
-- `lib/l10n/app_ar.arb`
-
-When adding new text:
-
-1. Add the same key to both ARB files.
-2. Put English text in `app_en.arb` and Arabic text in `app_ar.arb`.
-3. Regenerate localization with `flutter gen-l10n`.
-4. Use it in code via `AppLocalizations.of(context)!`.
-
-Example usage in widget code:
-
-```dart
-final l10 = AppLocalizations.of(context)!;
-Text(l10.examsResults);
-```
-
----
-
-## 🧪 Testing
-
-Run all tests:
-
-```powershell
-flutter test
-```
-
-Optional checks:
-
-```powershell
-flutter analyze
-```
-
----
-
-## 🛠️ Useful Commands
-
-```powershell
-flutter clean
-flutter pub get
-flutter gen-l10n
-flutter run
-flutter test
-```
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-1. Create a feature branch.
-2. Keep naming and folder structure consistent.
-3. Add/update tests where possible.
-4. Open a PR with clear summary and screenshots when UI changes are included.
-
----
-
-## 🖼️ App Screenshots
-
-Explore the two role-based workspaces below, then browse all 53 app screens. Edura supports English and Arabic; these captures show the Arabic interface.
+Two role-based workspaces, followed by the full gallery of all 53 screens. Edura supports English and Arabic; these captures show the Arabic interface.
 
 ### 🎓 Student experience
 
 <table>
   <tr>
-    <td align="center" width="50%"><strong>Home</strong><br><sub>Learning overview and recent activity</sub><br><img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="220"></td>
-    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Browse lessons and learning materials</sub><br><img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="220"></td>
+    <td align="center" width="50%"><strong>Home</strong><br><sub>Learning overview and recent activity</sub><br><br><img src="phots/photo_1_2026-12-06_20-35-33.jpg" alt="Student Home tab" width="220"></td>
+    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Browse lessons and learning materials</sub><br><br><img src="phots/photo_3_2026-12-06_20-35-33.jpg" alt="Student Lessons tab" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Exams</strong><br><sub>Track exam status and results</sub><br><img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="220"></td>
-    <td align="center"><strong>Chats</strong><br><sub>Keep in touch with teachers</sub><br><img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="220"></td>
+    <td align="center"><strong>Exams</strong><br><sub>Track exam status and results</sub><br><br><img src="phots/photo_7_2026-12-06_20-35-34.jpg" alt="Student Exams tab showing completed exams and results" width="220"></td>
+    <td align="center"><strong>Chats</strong><br><sub>Keep in touch with teachers</sub><br><br><img src="phots/photo_10_2026-12-06_20-35-34.jpg" alt="Student conversation with a teacher" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Profile</strong><br><sub>Personal progress and student tools</sub><br><img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="220"></td>
+    <td align="center"><strong>Profile</strong><br><sub>Personal progress and student tools</sub><br><br><img src="phots/photo_11_2026-12-06_20-35-34.jpg" alt="Student Profile tab" width="220"></td>
     <td></td>
   </tr>
 </table>
@@ -238,22 +148,25 @@ Explore the two role-based workspaces below, then browse all 53 app screens. Edu
 
 <table>
   <tr>
-    <td align="center" width="50%"><strong>Dashboard</strong><br><sub>Class insights and quick actions</sub><br><img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="220"></td>
-    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Publish lessons and manage homework</sub><br><img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="220"></td>
+    <td align="center" width="50%"><strong>Dashboard</strong><br><sub>Class insights and quick actions</sub><br><br><img src="phots/photo_23_2026-12-06_20-35-34.jpg" alt="Teacher Dashboard tab" width="220"></td>
+    <td align="center" width="50%"><strong>Lessons</strong><br><sub>Publish lessons and manage homework</sub><br><br><img src="phots/photo_25_2026-12-06_20-35-34.jpg" alt="Teacher Lessons tab" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Students</strong><br><sub>Review roster and learner progress</sub><br><img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="220"></td>
-    <td align="center"><strong>Chats</strong><br><sub>Communicate with students</sub><br><img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="220"></td>
+    <td align="center"><strong>Students</strong><br><sub>Review roster and learner progress</sub><br><br><img src="phots/photo_32_2026-12-06_20-35-34.jpg" alt="Teacher Students tab" width="220"></td>
+    <td align="center"><strong>Chats</strong><br><sub>Communicate with students</sub><br><br><img src="phots/photo_35_2026-12-06_20-35-34.jpg" alt="Teacher Chats tab" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Profile</strong><br><sub>Teaching details and account tools</sub><br><img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="220"></td>
+    <td align="center"><strong>Profile</strong><br><sub>Teaching details and account tools</sub><br><br><img src="phots/photo_36_2026-12-06_20-35-34.jpg" alt="Teacher Profile tab" width="220"></td>
     <td></td>
   </tr>
 </table>
 
 ### 🗂️ Full app gallery
 
-All additional screens from `phots/`, arranged in a compact gallery.
+<details>
+<summary><strong>Show all additional screens</strong></summary>
+
+<br>
 
 <table>
 <tr>
@@ -320,8 +233,11 @@ All additional screens from `phots/`, arranged in a compact gallery.
 <td align="center"><img src="phots/photo_51_2026-12-06_20-35-34.jpg" alt="Sign in · choose role" width="150"><br><sub>Sign in · choose role</sub></td>
 <td align="center"><img src="phots/photo_52_2026-12-06_20-35-34.jpg" alt="Password reset" width="150"><br><sub>Password reset</sub></td>
 <td align="center"><img src="phots/photo_53_2026-12-06_20-35-34.jpg" alt="Email verification" width="150"><br><sub>Email verification</sub></td>
+<td></td>
 </tr>
 </table>
+
+</details>
 
 ---
 
